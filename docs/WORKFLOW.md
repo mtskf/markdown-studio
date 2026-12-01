@@ -5,7 +5,7 @@ Worktree ベースの開発フローと自動化の構成。スキル・フッ�
 ## 全体の流れ
 
 ```
-/next-todo → [brainstorming] → writing-plans → [review-plan] → subagent-driven-development → /ship
+/next-todo → [brainstorming] → writing-plans → [review-plan] → subagent-driven-development → /ship-merge
 ```
 
 凡例:
@@ -18,7 +18,7 @@ Worktree ベースの開発フローと自動化の構成。スキル・フッ�
 3. `writing-plans` — 実装プラン作成 → `docs/plans/` に保存
 4. `[review-plan]` — プラン品質検証（構造・粒度・TDD・検証ステップ）
 5. `subagent-driven-development` — バッチ実行 + レビュー
-6. `/ship` — 以下を自動実行:
+6. `/ship-merge` — 以下を自動実行:
    1. `/commit --pr` (+parallel-checks, +sync-main) → コミット + PR 作成
    2. `/review-cycle` 1st pass → レビュー
    3. `/review-cycle --codex` 2nd pass → 別視点レビュー
